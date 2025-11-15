@@ -1,5 +1,3 @@
-# 🏠 Wiki Home — Optimized Dockerfiles
-
 Welcome to the Optimized Dockerfiles wiki — a curated collection maintained by Firas Mosbehi, providing production-ready, high-performance Dockerfiles for popular frameworks, libraries, and developer tools.
 
 This repository centralizes best practices for containerization, DevOps workflows, CI/CD integration, image security, and multi-stage builds.
